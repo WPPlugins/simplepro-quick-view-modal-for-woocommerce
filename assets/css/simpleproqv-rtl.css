@@ -1,0 +1,100 @@
+/**
+ * SimplePro Quick View Modal for WooCommerce - RTL Overrides
+ */
+
+.simpleproqv-image-trigger-wrap {
+	right: auto;
+	left: 10px;
+}
+
+.simpleproqv-modal__close,
+.simpleproqv-inline-panel__close {
+	right: auto;
+	left: 12px;
+}
+
+dialog.simpleproqv-modal.simpleproqv-mode-drawer {
+	margin: 0 auto 0 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	dialog.simpleproqv-modal.simpleproqv-mode-drawer {
+		transform: translateX(-100%);
+	}
+	dialog.simpleproqv-modal.simpleproqv-mode-drawer[open]:where(:not([data-closing])) {
+		transform: translateX(0);
+	}
+	@starting-style {
+		dialog.simpleproqv-modal.simpleproqv-mode-drawer[open]:where(:not([data-closing])) {
+			transform: translateX(-100%);
+		}
+	}
+}
+
+.simpleproqv-nav--prev {
+	left: auto;
+	right: -56px;
+}
+
+.simpleproqv-nav--next {
+	right: auto;
+	left: -56px;
+}
+
+.simpleproqv-nav svg {
+	transform: scaleX(-1);
+}
+
+.simpleproqv-sale-badge {
+	left: auto;
+	right: 12px;
+}
+
+.simpleproqv-product__title {
+	padding-right: 0;
+	padding-left: 36px;
+}
+
+.simpleproqv-product__price del {
+	margin-right: 0;
+	margin-left: 6px;
+}
+
+.simpleproqv-product__cart .variations th,
+.simpleproqv-product__cart .variations td {
+	text-align: right;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	dialog.simpleproqv-modal.simpleproqv-effect-slide-left {
+		transform: translateX(-48px);
+	}
+	dialog.simpleproqv-modal.simpleproqv-effect-slide-right {
+		transform: translateX(48px);
+	}
+	@starting-style {
+		dialog.simpleproqv-modal.simpleproqv-effect-slide-left[open]:where(:not([data-closing])) {
+			transform: translateX(-48px);
+		}
+		dialog.simpleproqv-modal.simpleproqv-effect-slide-right[open]:where(:not([data-closing])) {
+			transform: translateX(48px);
+		}
+	}
+}
+
+@media (max-width: 1080px) {
+	.simpleproqv-nav--prev {
+		right: 10px;
+		left: auto;
+	}
+	.simpleproqv-nav--next {
+		left: 10px;
+		right: auto;
+	}
+}
+
+@media (max-width: 767px) {
+	.simpleproqv-product__title {
+		padding-left: 42px;
+	}
+}

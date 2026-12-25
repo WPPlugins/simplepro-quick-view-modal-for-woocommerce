@@ -1,0 +1,261 @@
+/**
+ * SimplePro Quick View Modal for WooCommerce - Admin Settings Styles
+ */
+
+.simpleproqv-admin-wrap .simpleproqv-nav-tabs {
+	margin-bottom: 18px;
+}
+
+.simpleproqv-admin-wrap .simpleproqv-settings-form {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 4px 24px 16px;
+	max-width: 920px;
+}
+
+.simpleproqv-radio-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+}
+
+.simpleproqv-radio-option {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #f9fafb;
+}
+
+.simpleproqv-category-list {
+	max-height: 220px;
+	max-width: 480px;
+	overflow-y: auto;
+	padding: 10px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #ffffff;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+	gap: 6px 12px;
+}
+
+.simpleproqv-category-item {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.simpleproqv-term-count {
+	color: #646970;
+	font-size: 12px;
+}
+
+.simpleproqv-effect-badge {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #f0f6fc;
+	border: 1px solid #c5d9ed;
+	color: #1d4ed8;
+	font-size: 12px;
+	font-family: monospace;
+}
+
+.simpleproqv-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 20px 24px;
+	max-width: 920px;
+}
+
+.simpleproqv-doc-table {
+	margin: 12px 0 22px;
+}
+
+.simpleproqv-hook-list,
+.simpleproqv-feature-list {
+	list-style: disc;
+	margin-left: 20px;
+	line-height: 1.7;
+}
+
+.simpleproqv-inline-upsell {
+	max-width: 920px;
+	margin-top: 16px;
+	padding: 12px 16px;
+	border-left: 4px solid #2271b1;
+	background: #ffffff;
+	border-top: 1px solid #dcdcde;
+	border-right: 1px solid #dcdcde;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.simpleproqv-pro-card {
+	border-top: 4px solid #2271b1;
+}
+
+.simpleproqv-inline-control-row,
+.simpleproqv-color-pair {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 14px;
+}
+
+.simpleproqv-opacity-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+/* Live Admin Preview Card */
+.simpleproqv-settings-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 320px;
+	gap: 20px;
+	align-items: start;
+	max-width: 1260px;
+}
+
+.simpleproqv-live-preview-card {
+	position: sticky;
+	top: 46px;
+	padding: 16px;
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.simpleproqv-live-preview-card__title {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+
+.simpleproqv-preview-stage {
+	position: relative;
+	padding: 18px;
+	border-radius: 6px;
+	background: #f3f4f6;
+	overflow: hidden;
+	min-height: 220px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.simpleproqv-preview-product-box {
+	width: 100%;
+	padding: 12px;
+	background: #ffffff;
+	border-radius: 6px;
+	border: 1px solid #e5e7eb;
+	text-align: center;
+}
+
+.simpleproqv-preview-img {
+	height: 82px;
+	border-radius: 4px;
+	background: linear-gradient(135deg, #e5e7eb, #d1d5db);
+	margin-bottom: 10px;
+}
+
+.simpleproqv-preview-lines span {
+	display: block;
+	height: 8px;
+	border-radius: 4px;
+	background: #e5e7eb;
+	margin: 0 auto 6px;
+	width: 75%;
+}
+
+.simpleproqv-preview-lines span:last-child {
+	width: 45%;
+	margin-bottom: 12px;
+}
+
+.simpleproqv-preview-trigger {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 7px 14px;
+	border-radius: 5px;
+	border: 1.5px solid #111827;
+	background: #111827;
+	color: #ffffff;
+	font-weight: 600;
+	font-size: 12px;
+	cursor: pointer;
+}
+
+.simpleproqv-preview-overlay {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 14px;
+	background: rgba(15, 23, 42, 0.6);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.25s ease;
+}
+
+.simpleproqv-preview-overlay.is-visible {
+	opacity: 1;
+}
+
+.simpleproqv-preview-modal {
+	position: relative;
+	width: 100%;
+	padding: 14px;
+	border-radius: 8px;
+	background: #ffffff;
+	display: grid;
+	grid-template-columns: 72px 1fr;
+	gap: 10px;
+	align-items: center;
+	box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+	transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+}
+
+.simpleproqv-preview-close {
+	position: absolute;
+	top: 4px;
+	right: 8px;
+	font-size: 16px;
+	font-weight: 700;
+	color: #1f2937;
+}
+
+.simpleproqv-preview-modal__img {
+	height: 60px;
+	border-radius: 4px;
+	background: linear-gradient(135deg, #dbeafe, #93c5fd);
+}
+
+.simpleproqv-preview-price {
+	display: block;
+	color: #374151;
+	font-size: 12px;
+	margin-top: 2px;
+}
+
+.simpleproqv-replay-btn {
+	width: 100%;
+	margin-top: 10px !important;
+}
+
+@media (max-width: 1120px) {
+	.simpleproqv-settings-layout {
+		grid-template-columns: 1fr;
+	}
+	.simpleproqv-live-preview-card {
+		position: static;
+	}
+}

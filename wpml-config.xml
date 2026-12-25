@@ -1,0 +1,18 @@
+<wpml-config>
+	<admin-texts>
+		<key name="simpleproqv_settings">
+			<key name="button_text" />
+		</key>
+		<key name="simpleproqv_pro_settings">
+			<key name="view_details_text" />
+		</key>
+	</admin-texts>
+	<shortcodes>
+		<shortcode>
+			<tag>simpleproqv_button</tag>
+			<attributes>
+				<attribute>text</attribute>
+			</attributes>
+		</shortcode>
+	</shortcodes>
+</wpml-config>

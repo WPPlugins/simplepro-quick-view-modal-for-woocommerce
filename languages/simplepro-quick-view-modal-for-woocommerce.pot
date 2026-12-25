@@ -1,0 +1,556 @@
+# Copyright (C) 2026 Mohit Agarwal
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SimplePro Quick View Modal for WooCommerce 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simplepro-quick-view-modal-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-19T06:23:25+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: simplepro-quick-view-modal-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: simplepro-quick-view-modal-for-woocommerce.php
+#: includes/class-simpleproqv-settings.php:545
+msgid "SimplePro Quick View Modal for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: simplepro-quick-view-modal-for-woocommerce.php
+msgid "https://simpleproplugins.com/product/simplepro-quick-view-modal-pro/"
+msgstr ""
+
+#. Description of the plugin
+#: simplepro-quick-view-modal-for-woocommerce.php
+msgid "Fast, accessible, and customizable Quick View modal for WooCommerce products with 8 CSS3 transitions, keyboard navigation, shortcode support, WPML/Polylang, and RTL compatibility."
+msgstr ""
+
+#. Author of the plugin
+#: simplepro-quick-view-modal-for-woocommerce.php
+msgid "Mohit Agarwal"
+msgstr ""
+
+#. Author URI of the plugin
+#: simplepro-quick-view-modal-for-woocommerce.php
+msgid "https://simpleproplugins.com/"
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:115
+msgid "Loading product details…"
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:116
+msgid "Unable to load this product. Please try again."
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:117
+#: includes/class-simpleproqv-frontend.php:649
+msgid "Your session has expired. Please refresh the page and try again."
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:118
+#: includes/class-simpleproqv-frontend.php:601
+msgid "Close Quick View"
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:119
+#: includes/class-simpleproqv-frontend.php:613
+msgid "Previous product"
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:120
+#: includes/class-simpleproqv-frontend.php:623
+msgid "Next product"
+msgstr ""
+
+#. translators: 1: Action label (e.g. Quick View), 2: Product title.
+#: includes/class-simpleproqv-frontend.php:474
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:632
+msgid "Product Quick View"
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:686
+msgid "Invalid product ID."
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:695
+#: includes/class-simpleproqv-rest.php:106
+msgid "Product not found."
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:704
+#: includes/class-simpleproqv-rest.php:122
+msgid "This product is password protected."
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:705
+#: includes/class-simpleproqv-rest.php:129
+msgid "This product is not available."
+msgstr ""
+
+#: includes/class-simpleproqv-frontend.php:714
+msgid "Product could not be loaded."
+msgstr ""
+
+#: includes/class-simpleproqv-rest.php:70
+msgid "WooCommerce product ID to preview."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:80
+#: includes/class-simpleproqv-settings.php:221
+#: includes/class-simpleproqv-settings.php:223
+#: includes/class-simpleproqv-settings.php:238
+#: includes/class-simpleproqv-settings.php:614
+#: includes/class-simpleproqv-settings.php:849
+#: includes/class-simpleproqv-wpml.php:97
+msgid "Quick View"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:104
+msgid "Solid (custom colors)"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:105
+msgid "Outline"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:106
+msgid "Inherit Active Theme Button"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:118
+msgid "Short description (excerpt)"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:119
+msgid "Full product description"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:120
+msgid "Hide description"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:132
+msgid "WooCommerce Single"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:133
+msgid "Large"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:134
+msgid "Medium Large"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:135
+msgid "Full Original Size"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:147
+msgid "Button"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:148
+msgid "Text Link"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:149
+msgid "Popup Icon Trigger"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:161
+msgid "Before Add to Cart"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:162
+msgid "After Add to Cart"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:163
+msgid "Overlay on Product Image"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:175
+msgid "Fade"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:176
+msgid "Zoom In"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:177
+msgid "Zoom Out"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:178
+msgid "Slide Up"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:179
+msgid "Slide Down"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:180
+msgid "Slide Left"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:181
+msgid "Slide Right"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:182
+msgid "Flip 3D"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:237
+msgid "SimplePro Quick View"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:292
+msgid "Trigger & Placement"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:299
+msgid "Trigger Type"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:307
+msgid "Button Style Preset"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:315
+msgid "Shop Loop Position"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:323
+msgid "Button / Link Text"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:331
+msgid "Category Visibility"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:339
+msgid "Popup & Transitions"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:346
+msgid "Popup Effect"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:354
+msgid "Next / Previous Navigation"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:362
+msgid "Enable on Mobile Devices"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:370
+msgid "Product Description"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:378
+msgid "Product Image Size"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:386
+msgid "Appearance & Colors"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:393
+msgid "Quick View Background Color"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:402
+msgid "Overlay Background Color & Opacity"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:410
+msgid "Close Icon Color"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:419
+msgid "Quick View Button Colors"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:499
+msgid "General"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:500
+msgid "Shortcode & Hooks"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:512
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:538
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:549
+msgid "Quick View settings sections"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:603
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:607
+msgid "Live Quick View preview"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:608
+msgid "Live Preview"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:622
+msgid "Sample Product"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:629
+msgid "Replay Transition Effect"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:637
+msgid "Need more control over the Quick View popup?"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:638
+msgid "SimplePro Quick View Pro adds customizable summary field ordering, image zoom & lightbox gallery, related products, AJAX add-to-cart, and a custom View Product Details button."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:640
+msgid "Compare Free vs. Pro"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:656
+msgid "Shortcode Usage"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:657
+msgid "Place a Quick View trigger anywhere inside posts, pages, builders, or product loops:"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:661
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:662
+msgid "Description"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:668
+msgid "Renders the Quick View trigger for product ID 123 using your configured trigger type and text."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:672
+msgid "Overrides button text and trigger type (button, link, or popup) for that instance."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:676
+msgid "Automatically uses the current global product ID when placed inside a WooCommerce loop or single product template."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:681
+msgid "Key Template Hooks & Filters"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:683
+msgid "Filter the ordered list of summary fields displayed inside the modal."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:684
+msgid "Actions around the product image column."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:685
+msgid "Action responsible for rendering the Add to Cart area inside the modal."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:686
+msgid "Actions after the summary column and after the full product grid."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:701
+msgid "SimplePro Quick View Pro"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:702
+msgid "Unlock advanced customization and conversion features while keeping the lightweight core you already rely on."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:705
+msgid "Drag/reorder & toggle summary fields (Title, Rating, Price, Excerpt, Add to Cart, Meta)."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:706
+msgid "Interactive hover zoom and accessible fullscreen lightbox gallery."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:707
+msgid "Built-in Related Products section with configurable item count."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:708
+msgid "AJAX Add to Cart (including full variable product variation support inside the modal)."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:709
+msgid "Customizable \"View Product Details\" button (visibility, label, link target)."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:710
+msgid "Automatic updates and priority support with license key management."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:715
+msgid "Explore SimplePro Quick View Pro"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:726
+msgid "Choose how and where the Quick View trigger appears on your WooCommerce shop and archive pages."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:733
+msgid "Select the modal animation transition and product navigation behavior."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:755
+msgid "Popup Icon Trigger renders a compact accessible icon button ideal for product image overlays."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:772
+msgid "Choose \"Inherit Active Theme Button\" to blend automatically with Astra, Storefront, Kadence, or Blocksy."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:801
+msgid "Welcome to SimplePro Quick View Modal for WooCommerce!"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:802
+msgid "Pick your trigger type, colors, and popup transition to launch Quick View on your shop in under a minute."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:805
+msgid "Configure Quick View"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:806
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:817
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:840
+msgid "You can also place triggers manually anywhere using the [simpleproqv_button id=\"\"] shortcode."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:859
+msgid "Translatable via WPML String Translation and Polylang Strings Translations."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:881
+msgid "No product categories found yet. Leave empty to display Quick View for all products."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:885
+msgid "Product categories"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:900
+msgid "Select one or more categories to restrict Quick View visibility. Leave all unchecked to enable on every product."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:922
+msgid "Uses CSS3 transitions and automatically respects prefers-reduced-motion."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:941
+msgid "Allow visitors to navigate between visible products with Next / Previous buttons and Left / Right arrow keys."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:960
+msgid "Show Quick View triggers on smartphones and tablets (responsive layout)."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:1001
+msgid "Customize Quick View modal, backdrop overlay, close icon, and trigger button colors."
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:1043
+msgid "Opacity (%):"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:1068
+msgid "Background"
+msgstr ""
+
+#: includes/class-simpleproqv-settings.php:1078
+msgid "Text"
+msgstr ""
+
+#. translators: %s: WooCommerce plugin link.
+#: simplepro-quick-view-modal-for-woocommerce.php:83
+#, php-format
+msgid "SimplePro Quick View Modal for WooCommerce requires %s to be installed and active."
+msgstr ""
+
+#: simplepro-quick-view-modal-for-woocommerce.php:84
+msgid "WooCommerce"
+msgstr ""
+
+#. translators: 1: Minimum WooCommerce version, 2: Current WooCommerce version.
+#: simplepro-quick-view-modal-for-woocommerce.php:89
+#, php-format
+msgid "SimplePro Quick View Modal for WooCommerce requires WooCommerce %1$s or higher. You are running version %2$s."
+msgstr ""
+
+#: simplepro-quick-view-modal-for-woocommerce.php:162
+msgid "Settings"
+msgstr ""
+
+#: templates/popup-content.php:47
+msgid "Sale"
+msgstr ""
+
+#. translators: %d: Number of customer reviews.
+#: templates/popup-content.php:109
+#, php-format
+msgid "(%d review)"
+msgid_plural "(%d reviews)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/popup-content.php:172
+msgid "SKU:"
+msgstr ""
+
+#: templates/popup-content.php:173
+msgid "N/A"
+msgstr ""
+
+#: templates/popup-content.php:178
+msgid "Category:"
+msgid_plural "Categories:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/popup-content.php:183
+msgid "Tag:"
+msgid_plural "Tags:"
+msgstr[0] ""
+msgstr[1] ""
